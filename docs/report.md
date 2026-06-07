@@ -10,6 +10,7 @@
 3. step4 data: add sample tasks
 4. step5 docs: add report and test notes
 5. step6 add gitignore
+6. step7 docs: update usage information
 
 ## Что получилось
 Кратко опишите, что было создано в проекте.
