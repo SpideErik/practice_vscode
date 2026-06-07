@@ -9,6 +9,7 @@
 2. step3 feat: add task journal script
 3. step4 data: add sample tasks
 4. step5 docs: add report and test notes
+5. step6 add gitignore
 
 ## Что получилось
 Кратко опишите, что было создано в проекте.
