@@ -11,6 +11,8 @@
 4. step5 docs: add report and test notes
 5. step6 add gitignore
 6. step7 docs: update usage information
+7. step8 chore: replace instruction with history notes
+8. Перемещение файла smoke_test.md (папка создалась не на том уровне)
 
 ## Что получилось
 Кратко опишите, что было создано в проекте.
